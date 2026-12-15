@@ -4,3 +4,4 @@ Version: 0.1.0
 Summary: CTF Assistant — encoding detection, hash cracking, AI integration
 Requires-Python: >=3.10
 Requires-Dist: requests
+Requires-Dist: rich

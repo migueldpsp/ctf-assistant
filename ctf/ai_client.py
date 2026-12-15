@@ -26,10 +26,13 @@ def call_api(base_url: str, model: str, messages: list, api_key: str = "") -> st
         json = payload,
         timeout = None if model == "local-model" else 120
     )
-    #response.raise_for_status()
+    response.raise_for_status()
+    
+    """
     if not response.ok:
         print(response.json())  # muestra el error exacto
         response.raise_for_status()
+    """    
 
     """
     {
